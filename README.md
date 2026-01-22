@@ -46,7 +46,7 @@ A Full-Stack Vitals Dashboard that allows nurses to record patient vitals, calcu
 ## 🎬 Visual Demo
 
 ### 📹 Video Demonstration
-HER
+HERE
 [![Watch Demo](https://img.shields.io/badge/▶️_Watch_Demo-Video-red?style=for-the-badge)](https://drive.google.com/file/d/1ynVcoCI2h2nROD9QPrSs5YYlYDSWqiaS/view?usp=sharing)
 
 > **Demo showcases:**
